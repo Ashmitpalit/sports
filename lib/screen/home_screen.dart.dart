@@ -206,7 +206,7 @@ class _HomeScreenState extends State<HomeScreen>
                                       end: Alignment.bottomRight,
                                     ).createShader(bounds),
                                 child: const Text(
-                                  "Choose Your\nCompanion Type",
+                                  "Welcome to\nFit Traveller",
                                   style: TextStyle(
                                     fontSize: 34,
                                     fontWeight: FontWeight.bold,
@@ -218,7 +218,7 @@ class _HomeScreenState extends State<HomeScreen>
                               ),
                               const SizedBox(height: 6),
                               const Text(
-                                "One destination to find your perfect companion",
+                                "Run, Roam, Relish",
                                 style: TextStyle(
                                   fontSize: 16,
                                   fontWeight: FontWeight.w400,
